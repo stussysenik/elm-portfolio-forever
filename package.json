@@ -1,0 +1,20 @@
+{
+  "name": "elm-portfolio-forever",
+  "private": true,
+  "version": "1.0.0",
+  "packageManager": "bun@latest",
+  "type": "module",
+  "scripts": {
+    "dev": "bunx vite",
+    "build": "bunx vite build",
+    "preview": "bunx vite preview",
+    "elm:make": "bunx elm make src/Main.elm --output=elm.js",
+    "elm:watch": "bunx elm-live src/Main.elm -- --output=elm.js",
+    "check": "bunx elm make src/Main.elm --output=/dev/null"
+  },
+  "devDependencies": {
+    "elm": "^0.19.1-6",
+    "vite": "^5.0.0",
+    "vite-plugin-elm": "^3.0.1"
+  }
+}

@@ -1,0 +1,36 @@
+schema: spec-driven
+
+context: |
+  Tech stack: Elm 0.19.1, Vite, Pure CSS with custom properties
+  Aesthetic: Minimalist luxury, high contrast, editorial, professional
+  Target: Staff-level creative technologist portfolio
+  Domain: Personal portfolio with ASCII aesthetics and terminal-inspired design
+  
+  Key constraints:
+  - Static site generation
+  - WCAG AA minimum
+  - Mobile-first (320px to 6K)
+  - No server-side runtime
+  
+  Design system:
+  - 6 themes: Minimal (default), B&W, Studio, Terminal, Darkroom, Carbon
+  - 9 fonts: Inter, Crimson Pro, JetBrains Mono, Fira Code, Space Grotesk, Rubik, IBM Plex Mono, Times New Roman, Helvetica
+  - OKLCH color space for perceptual uniformity
+  - 60/30/10 color rule
+  - Golden ratio spacing via design tokens
+  
+  Navigation paradigms:
+  - Hybrid (default): Fixed header with accordion dropdown
+  - Sidebar: Desktop sidebar nav, mobile hybrid
+  - Drawer: Slide-out drawer
+
+rules:
+  proposal:
+    - Keep proposals under 800 words
+    - Include "Aesthetic Direction" section
+    - Include "Non-goals" section
+    - Reference elm/browser and elm/url for routing
+  tasks:
+    - Break tasks into chunks of max 2 hours
+    - Prioritize core navigation and routing first
+    - Theme system must be implemented before any page views
